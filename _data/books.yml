@@ -233,3 +233,10 @@
   w: 320
   h: 449
   color: "#9f9b8c"
+- slug: ghost-nation
+  title: "Ghost Nation"
+  author: "Chris Horton"
+  read: 2026-11-28
+  w: 320
+  h: 480
+  color: "#8f7067"
