@@ -265,7 +265,7 @@ details[open] summary.archive__item-title::after {
 }
 
 /* ---- Bookshelf ---------------------------------------------------------------
-   Covers stand on a shared baseline (books of different heights on a shelf),
+   Every cover is the same 2:3 size (the books sync crops them to 280x420),
    with a printed-spine fold and a slight 3D tilt on hover. Each cover shows its
    average colour (--c) until the image arrives, and width/height attributes
    reserve the space so nothing shifts. */
@@ -297,11 +297,7 @@ details[open] summary.archive__item-title::after {
   animation-delay: calc(var(--i) * 30ms);
 }
 
-/* every cell is as tall as the tallest cover shape, covers sit on its floor */
 .book__stage {
-  aspect-ratio: 0.62;
-  display: flex;
-  align-items: flex-end;
   perspective: 1000px;
 }
 
@@ -318,10 +314,12 @@ details[open] summary.archive__item-title::after {
   transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1),
     box-shadow 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
 
+  aspect-ratio: 2 / 3;
+
   img {
     display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
     border-radius: inherit;
   }
 
