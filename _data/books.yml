@@ -240,6 +240,13 @@
   w: 280
   h: 420
   color: "#cadae3"
+- slug: abundance
+  title: "Abundance"
+  author: "Ezra Klein and Derek Thompson"
+  read: 2026-11-29
+  w: 280
+  h: 420
+  color: "#fbf9ea"
 - slug: the-innovator-s-dilemma
   title: "The Innovator's Dilemma"
   author: "Clayton M. Christensen"
